@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" fill="none">
+  <defs>
+    <linearGradient id="mg-logo-frame" x1="8" y1="8" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C6E600" />
+      <stop offset="100%" stop-color="#F0A000" />
+    </linearGradient>
+    <linearGradient id="mg-logo-roof" x1="13" y1="12" x2="35" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5B700" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(4,4)">
+    <path d="M12.5 2.5H27.5L37.5 12.5V27.5L27.5 37.5H12.5L2.5 27.5V12.5L12.5 2.5Z" fill="#14161A" />
+    <path d="M13 4.2H27L35.8 13V27L27 35.8H13L4.2 27V13L13 4.2Z" stroke="url(#mg-logo-frame)" stroke-width="1.6" />
+    <path d="M9.5 15L20 8L30.5 15" stroke="url(#mg-logo-roof)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="7.2" y="18.2" width="2.6" height="9" rx="1.2" fill="#C6E600" />
+    <rect x="30.2" y="18.2" width="2.6" height="9" rx="1.2" fill="#C6E600" />
+    <path d="M13 27.5V17.4L20 23.4L27 17.4V27.5" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text x="54" y="24" font-family="Plus Jakarta Sans, DM Sans, system-ui, sans-serif" font-weight="800" font-size="16" fill="#14161A" letter-spacing="-0.02em">
+    Muscle <tspan fill="#4D7C0F">Garage</tspan>
+  </text>
+  <text x="54" y="38" font-family="JetBrains Mono, monospace" font-weight="600" font-size="9.5" fill="#B45309" letter-spacing="0.06em">
+    KORBA · EST. STRENGTH CLUB
+  </text>
+</svg>

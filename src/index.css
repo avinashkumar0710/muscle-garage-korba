@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --bg-page: #f7f6f2;
+  --ink-primary: #14161a;
+  --ease-craft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--bg-page);
+    color: var(--ink-primary);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.mg-card {
+  background-color: #fcfbf8;
+  border: 1px solid #e5e1d8;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+  transition: border-color 160ms var(--ease-craft), box-shadow 160ms var(--ease-craft);
+}
+
+.mg-card:hover {
+  border-color: #cfc9bc;
+  box-shadow: 0 8px 24px -8px rgba(15, 23, 42, 0.09);
+}
+
+@keyframes mg-slide-left {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes mg-slide-right {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.mg-hero-track-left {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: 65s linear infinite mg-slide-left;
+}
+
+.mg-hero-track-right {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: 72s linear infinite mg-slide-right;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .mg-hero-track-left,
+  .mg-hero-track-right {
+    animation: none;
+  }
+}

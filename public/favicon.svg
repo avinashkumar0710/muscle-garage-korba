@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <defs>
+    <linearGradient id="mg-frame" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C6E600" />
+      <stop offset="100%" stop-color="#F0A000" />
+    </linearGradient>
+    <linearGradient id="mg-roof" x1="9" y1="8" x2="31" y2="16" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5B700" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+  </defs>
+  <path d="M12.5 2.5H27.5L37.5 12.5V27.5L27.5 37.5H12.5L2.5 27.5V12.5L12.5 2.5Z" fill="#14161A" />
+  <path d="M13 4.2H27L35.8 13V27L27 35.8H13L4.2 27V13L13 4.2Z" stroke="url(#mg-frame)" stroke-width="1.6" />
+  <path d="M9.5 15L20 8L30.5 15" stroke="url(#mg-roof)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="7.2" y="18.2" width="2.6" height="9" rx="1.2" fill="#C6E600" />
+  <rect x="30.2" y="18.2" width="2.6" height="9" rx="1.2" fill="#C6E600" />
+  <path d="M13 27.5V17.4L20 23.4L27 17.4V27.5" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

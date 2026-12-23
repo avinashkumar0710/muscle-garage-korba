@@ -1,0 +1,6 @@
+{
+  "name": "Muscle Garage Korba - Gym Guide & Reviews",
+  "description": "Complete guide to Muscle Garage in Korba, Chhattisgarh. Find contact details, morning and evening gym timings, membership plans, location directions, and verified member reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
